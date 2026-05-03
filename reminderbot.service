@@ -1,0 +1,13 @@
+[Unit]
+Description=ReminderBot Telegram bot
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=%h/GitHub/my-config/ReminderBot
+ExecStart=/usr/bin/uv run python main.py
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=default.target
